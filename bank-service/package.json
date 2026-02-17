@@ -1,0 +1,8 @@
+{
+  "name": "bank-service-root",
+  "private": true,
+  "scripts": {
+    "start": "cd bank-service && node src/server.js",
+    "dev": "cd bank-service && npm run dev"
+  }
+}
